@@ -5,6 +5,7 @@ Shortcuts:
 * Shift A - Auto layout
 * A - New artboard
 * T klik - Tekst
+* Red/100 - met de slash maak je mapje aan in je kleuren. Met 100 kun je de intensiteit van je kleur bijvoorbeeld aangeven.
 
 Bij tekst:
 <br>Als je tekst nog niet met auto layout wilt: kun je pijltjes naar beneden of omhoog doen, met shift en pijltjes maak je de stappen groter.
