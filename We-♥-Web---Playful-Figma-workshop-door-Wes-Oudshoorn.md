@@ -4,6 +4,7 @@ Shortcuts:
 * Cmnd D - Duplicate
 * Shift A - Auto layout
 * A - New artboard
+* T klik - Tekst
 
 Bij tekst:
 <br>Als je tekst nog niet met auto layout wilt: kun je pijltjes naar beneden of omhoog doen, met shift en pijltjes maak je de stappen groter.
