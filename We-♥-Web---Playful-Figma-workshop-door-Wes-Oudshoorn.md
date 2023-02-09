@@ -1,10 +1,9 @@
 ## Figma
 Shortcuts: 
-
-<br>Command / voor de shortcuts
-<br>Cmnd D - Duplicate
-<br>Shift A - Auto layout
-A - New artboard
+* Command / voor de shortcuts
+* Cmnd D - Duplicate
+* Shift A - Auto layout
+* A - New artboard
 
 Bij tekst:
 <br>Als je tekst nog niet met auto layout wilt: kun je pijltjes naar beneden of omhoog doen, met shift en pijltjes maak je de stappen groter.
