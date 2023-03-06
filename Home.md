@@ -13,6 +13,6 @@ Index.ejs
 <br> Ik heb mijn eerste ontwerp van mijn visitekaartje omgezet in Node js
 
 ## Integreren 🖊️ 
-Ik heb een live link voor de pagina gemaakt op Cyclic. Dit is de link: https://helpful-puce-shark.cyclic.app/
+Ik heb een live link voor de pagina gemaakt op Cyclic. Dit is de link: https://helpful-puce-shark.cyclic.app/ Deze link heb ik in mijn about section ook geplaatst, zodat hij makkelijk te vinden is.
 
 ## Testen 🧪 
