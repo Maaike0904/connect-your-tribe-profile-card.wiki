@@ -16,5 +16,5 @@ Index.ejs
 Ik heb een live link voor de pagina gemaakt op Cyclic. Dit is de link: https://helpful-puce-shark.cyclic.app/ Deze link heb ik in mijn about section ook geplaatst, zodat hij makkelijk te vinden is.
 
 ## Testen 🧪 
-Op mobiel ziet het visitekaartje er oke uit, maar je kunt wel naar links, rechts, omhoog en omlaag scrollen. Ik wilde ook testen wat de lichtbal voor effect zou hebben op de telefoon, aangezien je geen muis hebt. De lichtvlek volgt je vinger, dus dat is wel grappig. Dit zou alleen nog soepeler kunnen of gewoon uit, zodat je makkelijker op de buttons kunt klikken. Deze issues heb ik ingeschoten, en kun je hier teruglezen.
+Op mobiel ziet het visitekaartje er oke uit, maar je kunt wel naar links, rechts, omhoog en omlaag scrollen. Ik wilde ook testen wat de lichtbal voor effect zou hebben op de telefoon, aangezien je geen muis hebt. De lichtvlek volgt je vinger, dus dat is wel grappig. Dit zou alleen nog soepeler kunnen of gewoon uit, zodat je makkelijker op de buttons kunt klikken. Deze issues heb ik ingeschoten, en kun je [hier](https://github.com/Maaike0904/connect-your-tribe-profile-card/issues) teruglezen.
 <br>![WhatsApp Image 2023-03-06 at 18 16 24](https://user-images.githubusercontent.com/112861144/223183028-1d35c28f-4675-419a-a45c-89cb8adac7b7.jpeg)
