@@ -1,6 +1,6 @@
 ## Analyseren 👀
 Voor deze opdracht hebben we het oude visitekaartje van semester 1, opnieuw vormgegeven en gebouwd met Node.js. Voordat ik ben begonnen heb ik mijn gegevens ingevuld op whois.fdnd.nl. Deze gegevens heb ik opgehaald en gekoppeld aan het visitekaartje. 
-<img width="616" alt="Scherm­afbeelding 2023-03-06 om 16 50 42" src="https://user-images.githubusercontent.com/112861144/223161099-54b01032-de22-47a0-bf35-55aafd930dfb.png">
+<br><img width="616" alt="Scherm­afbeelding 2023-03-06 om 16 50 42" src="https://user-images.githubusercontent.com/112861144/223161099-54b01032-de22-47a0-bf35-55aafd930dfb.png">
 
 ## Ontwerpen 🎨 
 ![WhatsApp Image 2023-03-06 at 17 13 33](https://user-images.githubusercontent.com/112861144/223181498-1d83a838-49b5-4549-8a02-e965503a2d91.jpeg)
