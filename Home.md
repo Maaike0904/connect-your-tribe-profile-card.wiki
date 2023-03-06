@@ -18,4 +18,4 @@ Ik heb een live link voor de pagina gemaakt op Cyclic. Dit is de link: https://h
 ## Testen 🧪 
 Op mobiel ziet het visitekaartje er oke uit, maar je kunt wel naar links, rechts, omhoog en omlaag scrollen. Ik wilde ook testen wat de lichtbal voor effect zou hebben op de telefoon, aangezien je geen muis hebt. De lichtvlek volgt je vinger, dus dat is wel grappig. Dit zou alleen nog soepeler kunnen of gewoon uit, zodat je makkelijker op de buttons kunt klikken. Deze issues heb ik ingeschoten, en kun je [**hier**](https://github.com/Maaike0904/connect-your-tribe-profile-card/issues) teruglezen.
 <br>
-![width="600" alt="WhatsApp Image 2023-03-06 at 18 16 24](https://user-images.githubusercontent.com/112861144/223184522-4f67b184-d5d8-48c3-ab63-5baaa5dc826c.jpeg")
+![width="600" WhatsApp Image 2023-03-06 at 18 16 24](https://user-images.githubusercontent.com/112861144/223184522-4f67b184-d5d8-48c3-ab63-5baaa5dc826c.jpeg)
