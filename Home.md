@@ -16,7 +16,12 @@ Ik heb bosloten om mijn nieuwe ontwerp wat eenvoudiger te maken, en alles in 1 o
 ## Bouwen 🏗️ 
 Index.ejs
 <img width="1440" alt="Scherm­afbeelding 2023-02-09 om 11 48 30" src="https://user-images.githubusercontent.com/112861144/217792989-4d5105bc-5d75-42d0-ac05-9e0764c0695f.png">
-<br> Ik heb mijn eerste ontwerp van mijn visitekaartje omgezet in Node js
+<br> Ik heb mijn eerste ontwerp van mijn visitekaartje omgezet in Node js. 
+<br> Ik heb daarna de overbodige pagina's verwijderd en alleen nog een head.ejs, footer.ejs en een index.ejs gebruikt. (Buiten de index.js, en alle andere benodigde pagina's van bijvoorbeeld de package.json)
+
+In mijn H1 heb ik de volgende code gebruikt: [<h1><%=member.name%> <%=member.surname%> :)</h1>](https://github.com/Maaike0904/connect-your-tribe-profile-card/blob/7d13b5cb7911082d0febaff0dcc4fcff1baa9e53/views/index.ejs#L11) Hiermee kun je de Naam en achternaam uit de API halen.
+
+Hierbij heb je ook een stukje [Javascript](https://github.com/Maaike0904/connect-your-tribe-profile-card/blob/7d13b5cb7911082d0febaff0dcc4fcff1baa9e53/index.js#L6-L8) nodig om het op te kunnen halen uit de API. 
 
 ## Integreren 🖊️ 
 Ik heb een live link voor de pagina gemaakt op Cyclic. Dit is de link: https://helpful-puce-shark.cyclic.app/ Deze link heb ik in mijn about section ook geplaatst, zodat hij makkelijk te vinden is.
