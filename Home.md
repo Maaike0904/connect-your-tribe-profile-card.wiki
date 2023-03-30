@@ -35,7 +35,7 @@ Op mobiel ziet het visitekaartje er oke uit, maar je kunt wel naar links, rechts
 
 ### Lighthouse test
 Uit de test komt een resultaat van 95%. Er is iets mis met het contrast. Dit komt denk ik door de donkere overlay van de schijnwerper.
-<img width="522" alt="Scherm­afbeelding 2023-03-30 om 13 29 55" src="https://user-images.githubusercontent.com/112861144/228822858-eaeaac05-8d95-4ed6-b325-b3d336f97169.png">
+<br><img width="522" alt="Scherm­afbeelding 2023-03-30 om 13 29 55" src="https://user-images.githubusercontent.com/112861144/228822858-eaeaac05-8d95-4ed6-b325-b3d336f97169.png">
 <img width="904" alt="Scherm­afbeelding 2023-03-30 om 13 30 29" src="https://user-images.githubusercontent.com/112861144/228822860-4d4d8884-c5be-4159-bd24-69a83604a704.png">
 <img width="904" alt="Scherm­afbeelding 2023-03-30 om 13 30 39" src="https://user-images.githubusercontent.com/112861144/228822864-6ce44a10-e841-4db3-b23e-186a8c7bc3d3.png">
 
