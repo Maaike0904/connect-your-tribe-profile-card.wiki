@@ -3,9 +3,9 @@ Voor deze opdracht hebben we het oude visitekaartje van semester 1, opnieuw vorm
 <br><img width="616" alt="Scherm­afbeelding 2023-03-06 om 16 50 42" src="https://user-images.githubusercontent.com/112861144/223161099-54b01032-de22-47a0-bf35-55aafd930dfb.png">
 
 ## Ontwerpen 🎨 
-Ik heb verschillende dingen geprobeerd. Ik wilde eigenlijk voor idee 2 gaan
+Ik heb verschillende dingen geprobeerd. Ik wilde eigenlijk voor idee 2 gaan met informatie-titels die omstebeurt dik gedrukt animeren. Hier wilde ik een pop-up in verwerken als je op een titel klikt.
 ![WhatsApp Image 2023-03-06 at 17 13 33](https://user-images.githubusercontent.com/112861144/223181498-1d83a838-49b5-4549-8a02-e965503a2d91.jpeg)
-<br> Ik wilde ook een pop-up maken, waarbij je bijvoorbeeld mijn woonplaats visueel in beeld hebt.
+<br> Ik wilde een pop-up maken, waarbij je bijvoorbeeld mijn woonplaats visueel in beeld hebt. Hier heb ik 2 versies van geprobeerd.
 <br>![WhatsApp Image 2023-03-06 at 17 13 33](https://user-images.githubusercontent.com/112861144/223181403-d1722a5a-2dee-4e2b-9605-4a84163b8e39.jpeg)
 
 ### Nieuw ontwerp
