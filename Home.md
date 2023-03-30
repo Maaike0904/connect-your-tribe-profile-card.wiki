@@ -1,5 +1,5 @@
 ## Analyseren 👀
-Voor deze opdracht hebben we het oude visitekaartje van semester 1, opnieuw vormgegeven en gebouwd met Node.js. Voordat ik ben begonnen heb ik mijn gegevens ingevuld op whois.fdnd.nl. Deze gegevens heb ik opgehaald en gekoppeld aan het visitekaartje. 
+Voor deze opdracht hebben we het oude visitekaartje van semester 1, opnieuw vormgegeven en gebouwd met Node.js. Voordat ik ben begonnen heb ik mijn gegevens ingevuld op whois.fdnd.nl. Deze gegevens heb ik opgehaald en gekoppeld aan het visitekaartje. Ik heb dus ook gekeken naar welke informatie ik uit de API kon halen om te gebruiken.
 <br><img width="616" alt="Scherm­afbeelding 2023-03-06 om 16 50 42" src="https://user-images.githubusercontent.com/112861144/223161099-54b01032-de22-47a0-bf35-55aafd930dfb.png">
 
 ## Ontwerpen 🎨 
