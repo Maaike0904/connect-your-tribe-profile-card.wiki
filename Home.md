@@ -5,7 +5,8 @@ Voor deze opdracht hebben we het oude visitekaartje van semester 1, opnieuw vorm
 ## Ontwerpen 🎨 
 Ik heb verschillende dingen geprobeerd
 ![WhatsApp Image 2023-03-06 at 17 13 33](https://user-images.githubusercontent.com/112861144/223181498-1d83a838-49b5-4549-8a02-e965503a2d91.jpeg)
-![WhatsApp Image 2023-03-06 at 17 13 33](https://user-images.githubusercontent.com/112861144/223181403-d1722a5a-2dee-4e2b-9605-4a84163b8e39.jpeg)
+<br> Ik wilde ook een pop-up maken, waarbij je bijvoorbeeld mijn woonplaats visueel in beeld hebt.
+<br>![WhatsApp Image 2023-03-06 at 17 13 33](https://user-images.githubusercontent.com/112861144/223181403-d1722a5a-2dee-4e2b-9605-4a84163b8e39.jpeg)
 
 ### Nieuw ontwerp
 Ik heb bosloten om mijn nieuwe ontwerp wat eenvoudiger te maken, en alles in 1 oogopslag te laten zien. Met behulp van de buttons kun je mijn pagina's bekijken om meer over mij te weten te komen of contact met mij op te zoeken.
