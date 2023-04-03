@@ -26,7 +26,7 @@ Hierbij heb je ook een stukje [Javascript](https://github.com/Maaike0904/connect
 Ik heb [port 8001](https://github.com/Maaike0904/connect-your-tribe-profile-card/blob/7d13b5cb7911082d0febaff0dcc4fcff1baa9e53/index.js#L38) gebruikt, omdat port 8000 al in gebruik was.
 
 ## Integreren 🖊️ 
-Ik heb een live link voor de pagina gemaakt op Cyclic. Dit is de link: https://helpful-puce-shark.cyclic.app/ Deze link heb ik in mijn about section ook geplaatst, zodat hij makkelijk te vinden is.
+Ik heb een live link voor de pagina gemaakt op Cyclic. Dit is de link: https://rose-cloudy-duckling.cyclic.app/ Deze link heb ik in mijn about section ook geplaatst, zodat hij makkelijk te vinden is.
 
 ## Testen 🧪 
 Op mobiel ziet het visitekaartje er oke uit, maar je kunt wel naar links, rechts, omhoog en omlaag scrollen. Ik wilde ook testen wat de lichtbal voor effect zou hebben op de telefoon, aangezien je geen muis hebt. De lichtvlek volgt je vinger, dus dat is wel grappig. Dit zou alleen nog soepeler kunnen of gewoon uit, zodat je makkelijker op de buttons kunt klikken. Deze issues heb ik ingeschoten, en kun je [**hier**](https://github.com/Maaike0904/connect-your-tribe-profile-card/issues) teruglezen.
